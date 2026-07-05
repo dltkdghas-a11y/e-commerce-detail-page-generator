@@ -1,0 +1,8 @@
+{
+  "name": "E-Commerce Detail Page Generator",
+  "description": "An AI-powered tool that automatically synthesizes and designs e-commerce detail pages by combining a reference layout with a new product image.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
